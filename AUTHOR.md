@@ -7,3 +7,7 @@ Ground each installment early in a specific construction from recent mathematics
 Start from an important step in a specific frontier argument and work backwards through whatever older mathematics it needs. Interleave observation, invention, failed predictions and a test readers can attempt before the outcome. Explain why the step is needed. Avoid puzzles chosen just for strangeness. “Dimension is more fundamental than number” was an assistant's speculative slogan, with no attribution to the papers.
 
 The selected voice and structure are those of 1B. Start learning on the first screen. Make the animal's behavior the reason for a calculation. Bring forward open questions from the last chapter and distinguish a rule observed on one patch from a mechanism tested on a new one.
+
+## Flagella reboot
+
+Use familiar silhouettes, motion, feeding and ecology. Let the mathematics supply the strangeness. Assume the reader readily understands linear independence, redundancy and span with concrete examples. Keep axes, units and what one observation represents explicit. Name a concept as soon as it does useful work. Reuse the name in predictions. Bring a genuinely consequential issue from a proof into the story early. Follow each story with a compact reference and source map. The archived cobbler canon does not govern the pond.

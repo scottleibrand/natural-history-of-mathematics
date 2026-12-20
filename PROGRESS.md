@@ -1,7 +1,5 @@
 # Reading progress
 
-1. The reader chose the interleaved 1B opening. The official chapter keeps its experiment and restores the cloth explanation with a saucer. Earlier comparison versions are in Git at 29d8c0e.
-2. The third mouth follows the unresolved geography of Chapter 1. Await feedback.
-3. The arithmetic of halves and 4. The milk tooth are provisional. Their historic filenames preserve incoming links. Original Reader copies have earlier numbering. The reader is handling archiving.
+Flagella is a fresh start. Chapter 1, [The average animal](flagella/01-the-average-animal.md), introduces Hitch and the shrimp. Await the reader’s assessment. Keep the pond’s experimental rules and vocabulary in [the field notes](flagella/notes.md).
 
-Keep one to three chapters ahead each time. Save fresh articles with Recommended and the series tag. Preserve highlights on earlier copies. Await feedback before drafting beyond Chapter 4.
+The previous series is preserved in [the cobbler archive](cobblers.md). The reader finished The exchange and The third mouth. The alien anatomy demanded too much interpretation and the discoveries needed explicit names and reusable rules. The other cobbler drafts are outside the new continuity.
