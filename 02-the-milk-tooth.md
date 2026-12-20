@@ -1,6 +1,6 @@
 # The milk tooth
 
-*The Natural History of Mathematics · Chapter 2*
+*The Natural History of Mathematics · Chapter 3*
 
 For nine days after the young cobblers went to sea we watched a small animal dig an exceedingly deep hole in the bank.
 
@@ -264,4 +264,4 @@ Gimlet’s mother reached in and ate the fruit.
 
 ---
 
-[Previous · The exchange](01-the-exchange.md) · [Series](README.md) · [Field notes and sources](fieldwork/listener.md)
+[Previous · The arithmetic of halves](02-the-arithmetic-of-halves.md) · [Series](README.md) · [Field notes and sources](fieldwork/listener.md)

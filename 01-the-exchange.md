@@ -260,4 +260,4 @@ Then she put down the one that would stay where it was put.
 
 ---
 
-[Series](README.md) · [Field notes and sources](DISCOVERIES.md) · [Next · The milk tooth](02-the-milk-tooth.md)
+[Series](README.md) · [Field notes and sources](DISCOVERIES.md) · [Next · The arithmetic of halves](02-the-arithmetic-of-halves.md)

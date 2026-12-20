@@ -1,6 +1,7 @@
 # Reading progress
 
-1. [The exchange](01-the-exchange.md) is in Reader. No reading feedback yet.
-2. [The milk tooth](02-the-milk-tooth.md) is the provisional installment waiting in Reader. Revise or replace based on feedback. Its new rules remain provisional.
+1. The exchange was read. The reader liked the alienness but learned no new math. Leave it intact.
+2. The arithmetic of halves was inserted to let the reader discover a local-to-global bound. Await feedback.
+3. The milk tooth is provisional. Keep the original GitHub path for Reader and feed links. The stored Reader body predates renumbering. The title and current GitHub text control.
 
-Keep one to three chapters waiting each time. Confirm progress from the reader’s feedback. Both articles use Recommended and natural history of mathematics.
+Keep one to three speculative installments waiting each time. Tag them Recommended and natural history of mathematics. Revise or replace based on feedback.

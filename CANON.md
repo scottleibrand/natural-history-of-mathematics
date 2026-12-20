@@ -8,4 +8,8 @@ Mrs. Cobb starts with two windows and a door. Her notched neighbor starts with t
 
 ## Provisional observations from chapter 2
 
+Shingle feet follow primitive integer strokes shorter than four units on periodic two-coordinate linings. A full joint dinner needs independent control. In the visiting brood each child requires five sixths of a solo meal. Food capacity scales with log of the reachable positions. The fork tests periods 3 and 4. A separate scrap tests 8. The actual strokes remain unknown. The drawn diamond is one possible reconstruction. See [the model](fieldwork/halves.md).
+
+## Provisional observations from chapter 3
+
 Bell uses he/him. Orchard grass sheds knobs. Listeners invert along factors 7 and 11. Each head has a short and a long tooth, reversed at the other end. Both heads share a bladder. The four readings are taken on a steady patch. The mother reverses her head, Gimlet uses two heads. See [the model](fieldwork/listener.md). Revise with the story after feedback.
