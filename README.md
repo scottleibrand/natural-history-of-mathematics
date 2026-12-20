@@ -8,6 +8,12 @@ Mrs. Cobb gets a remarkably good price for a child with a damaged fringe. What d
 
 [Download the chapter as an EPUB](The-Exchange.epub) · [Field notes and sources](DISCOVERIES.md) (spoilers) · [Reproduce the arithmetic](fieldwork/check.py)
 
+## [1B · The exchange](01b-the-exchange.md)
+
+An alternative opening. The survey party tries to raise Mrs. Cobb’s brood and comes up one child short. Either opening leads to Chapter 2.
+
+[Download Chapter 1B as an EPUB](The-Exchange-B.epub) · [Field notes](DISCOVERIES.md) · [Check the arithmetic](fieldwork/check.py)
+
 ## [2 · The arithmetic of halves](02-the-arithmetic-of-halves.md)
 
 The old female gets two bad reports from her fork. Why would she recommend the dearest nursery on the beach?

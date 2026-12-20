@@ -1,6 +1,6 @@
 """Chapter 1. Run with python3 fieldwork/check.py. Standard library only."""
 from fractions import Fraction as F
-from itertools import combinations, product
+from itertools import combinations, product, permutations, combinations_with_replacement
 from math import log
 
 # One normalized component. Divide through by log(11), then work exactly.
@@ -78,3 +78,31 @@ for i,j in product(range(3),repeat=2):
         works.append((i,j))
 assert works==[(0,0),(0,1),(1,0),(1,1)]
 print('Successful exchanges out of nine',works)
+
+# Alternate opening. Each gap is the part from which a child is excluded.
+# A completely packed nursery feeds each child on two equal shares.
+assert set(tuple(meals(cuts,p)) for p in permutations(pairs))=={(F(2,3),)*3}
+# First cut at 7/6 leaves one child short even with the rest to itself.
+assert length(F(7,6),b)/full==F(4,7)
+assert length(a,F(7,6))/full==F(3,7)
+# At 5/4 the full patch is divided into 3/5 and 2/5.
+# At 6/5 a missing low strip ends exactly halfway across the food.
+for x,ticks in [(a,9),(F(9,8),8),(F(6,5),F(15,2)),(F(5,4),F(36,5)),(F(9,7),7),(b,6)]:
+    assert 9/x==ticks and length(x,b)/full==(F(ticks)-6)/3
+print('Alternate opening verified.')
+# Weigh by exclusion. Total work on a patch equals two full solo rates.
+ruler=[a,F(7,6),F(4,3),b]
+eaten=[21*x for x in meals(ruler,pairs)]
+assert eaten==[F(63,4),F(57,4),12]
+assert [21-x for x in reversed(eaten)]==[9,F(27,4),F(21,4)]
+assert [21*x for x in meals(ruler,['AC','AB','BC'])]==[F(63,4),12,F(57,4)]
+# Which neighbors could part with one diagonal, take a window and succeed?
+possible=[]
+for brood in combinations_with_replacement(range(3),3):
+    if 2 in brood:
+        after=list(brood)
+        after[after.index(2)]=0
+        if schedules(after):
+            possible.append(brood)
+assert possible==[(1,2,2)]
+print('Neighbor prediction verified',possible)
