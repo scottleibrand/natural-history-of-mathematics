@@ -1,6 +1,6 @@
 # The arithmetic of halves
 
-*The Natural History of Mathematics · Chapter 2*
+*The Natural History of Mathematics · Chapter 3*
 
 The old female with the notch in her lip had a customer.
 
@@ -326,4 +326,4 @@ She ate it.
 
 ---
 
-[Previous · The exchange](01-the-exchange.md) · [Series](README.md) · [Field notes and sources](fieldwork/halves.md) · [Next · The milk tooth](02-the-milk-tooth.md)
+[Previous · The third mouth](02-the-third-mouth.md) · [Series](README.md) · [Field notes and sources](fieldwork/halves.md) · [Next · The milk tooth](02-the-milk-tooth.md)

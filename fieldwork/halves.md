@@ -1,6 +1,6 @@
 # After the arithmetic of halves
 
-[Chapter 2](../02-the-arithmetic-of-halves.md) · [Series](../README.md)
+[Chapter 3](../02-the-arithmetic-of-halves.md) · [Series](../README.md)
 
 ## Why this particular piece of mathematics?
 

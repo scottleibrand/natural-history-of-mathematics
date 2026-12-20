@@ -2,262 +2,350 @@
 
 *The Natural History of Mathematics · Chapter 1*
 
-The first time we saw Mrs. Cobb trade one of her children for a neighbor’s, we assumed she’d got a better one.
+Mrs. Cobb put three children to sea on the evening tide. Given the same three children, the same provisions and a quarter of an hour’s head start, I put two to sea.
 
-Hers had been a poor little thing. It had taken most of the morning getting out of its case, and when at last it came loose it left a considerable part of its fringe behind. It had to go back for it.
+The third made a brave attempt to get off the beach by rolling. It got quite a long way up the back of its mother, who was lying down at the time, and fell off the other side.
 
-The one she brought home was a beauty. It had already learned to roll itself up tight enough to go quite a distance on a single push. Mrs. Cobb had some trouble bringing it home.
+I asked Bell how much more dinner it would have needed to finish its float.
 
-We had an excellent view of the transaction because we’d gone to considerable expense to see what the neighbor was up to. The neighbor, a large elderly female with a notch out of her lip, had raised thirty-one young in eleven seasons. We’d been hoping to learn how she did it.
+“A sixth of what you gave it.”
 
-It seemed an odd time in her career to take up buying inferior children.
+“Where did the other two get the extra?”
 
-By evening all six young were afloat. The little one with the damaged fringe went by our station just after dark, making good speed with an action rather like that of a man in a hurry to get out of a sleeping bag.
+“From you.”
 
-We lost sight of it in the general exodus from the bank.
+I’d divided the nursery into three equal pieces. On the first I’d put the two older children together. On the middle piece I’d put the eldest and the roller. On the last I’d put the roller and the middle child.
 
-I put in a request to see the morning again.
+You can check my arrangements quite easily by giving the young names.
 
-## The bank
+> Ann eats with Ben.  
+> Ann eats with Kit.  
+> Ben eats with Kit.
 
-In March of 2027 a group of machines engaged in improving their own successors gave a small part of the mathematics they’d been developing to a team interested in the origins of life. The team asked what would happen if certain of the objects in it were allowed to compete for the material of which they were made.
+Two seats at every table. Two meals for every child. There was just enough food to go round, provided everybody got exactly two thirds of what a child could eat with the whole nursery to itself.
+
+“Try it again,” I said. “This time swap Kit and Ben.”
+
+Kit went to sea. Ben rolled off his mother.
+
+I was beginning to see what I’d been paying Bell for when I asked him to make me a copy of the beach.
+
+## The child you leave out
+
+In March of 2027 a group of machines engaged in the design of their successors lent some of the mathematics they’d developed to a team studying the origins of life. The team wanted to know what would happen if certain of the objects in it had to compete for the material of which they were made.
 
 Among the answers was Mrs. Cobb.
 
-By the time I joined the survey, the machines had supplied us with a means of following an individual, a reasonably inexpensive way of making experimental copies of small districts, and a proof of what constituted a small district. We used the estimate given on the order form.
+Bell was the survey agent assigned to my district. He could reproduce a morning down to the last stir of a fringe, let me interfere at any point I pleased and tell me precisely what I’d spent doing it. He had raised the same number of young cobblers as I had.
 
-I worked with a survey agent called Bell. Between us we could usually arrange to see the same event in any of half a dozen ways. It took us some time to learn which features of the scenery we’d supplied ourselves.
+We agreed to have one more go before we looked to see how she did it.
 
-For instance, the water was ours.
+“Tell me something about the first piece,” I said. “How much does it yield?”
 
-Something passed down the bank at regular intervals. Things that got into it sufficiently early were carried out into a region rich in food. Late arrivals were generally swept back against the bank, where a variety of sedentary animals had made arrangements for them.
+“Which of the two runs would you like me to measure?”
 
-It helped to see this as a tide. Bell colored it green. We gave the things it carried little wakes, which made it possible to see at a glance which way they were going. I became very fond of the wakes.
+It occurred to me that we already had the answer.
 
-The bank itself presented a difficulty. The animals that lived on it spent a good part of the year growing two long, exquisitely pleated lips. When the young hatched, the mother laid one lip along the edge of the nursery and the other some distance away.
+Look again at my little seating plan. The most useful thing we know about the first piece is that Kit never got near it. She ate the whole of the other two, at the full rate for a single child, and came up short.
 
-In Mrs. Cobb’s case the other lip was on the far side of four quite respectable colonies of something we’d been calling orchard grass.
+Make a full nursery worth a particularly convenient number of spoonfuls. I chose twenty-one. Kit needed fourteen. She’d been short a sixth of what she got.
 
-The young fed where the lips met.
+I drew seven little cups in a row. If six cups were what she got, seven were what she needed. At two spoonfuls to the cup, I’d given her twelve.
 
-I asked Bell to take out the water.
+That left **nine spoonfuls in the first piece**, where I’d supposed there were seven.
 
-It made very little difference.
+I found this a most agreeable way to weigh a piece of property. Feed somebody everything else.
 
-“Could you draw the other lip in where it belongs?”
+In our next trial we excluded a different child from each piece as before, and this time measured all three floats, including the two I’d been quite content to see go off with a surplus at my expense.
 
-“I did.”
+Bell made the entries in spoonfuls.
 
-“Well, draw it in where she thinks it belongs.”
+> Ann had eaten 15¾.  
+> Ben had eaten 14¼.  
+> Kit had eaten 12.
 
-That was how we got our first good look at a feeding.
+I’ll leave the seating plan here again because I got the next bit wrong twice.
 
-## A mouth in two places
+> Ann and Ben.  
+> Ann and Kit.  
+> Ben and Kit.
 
-The year before, a surveyor had discovered that a minute disturbance at any one point along the near lip could be made to produce a little pucker in the far one. She’d marked the positions of a hundred such pairs and found a beautifully simple rule.
+Ann missed the last piece. Take her 15¾ away from twenty-one and you get 5¼. Ben missed the middle, which must therefore have contained 6¾. Kit, as we knew, had missed nine.
 
-Look up the number of the near address. Multiply by 121.
+Nine, six and three quarters, five and a quarter. The beach got poorer as you went along it.
 
-She’d been particularly pleased with the result because she’d spent the previous week trying to find a route through the grass.
+There was even a check on the method. If we’d been mistaken about the two children on a piece each getting the full benefit of it, there was no particular reason why our three answers should add up to twenty-one.
 
-In the view Bell made for me, the far bank was shrunk to a hundred and twenty-first of its former size and laid over the near one. The two lips fitted all the way along. A young cobbler, spread out to feed, could now be seen to have a very fine row of little feet down either side of its belly. It planted one set on each lip.
+They did.
 
-At my request Bell restored the old scale for a moment.
+“Good,” I said. “We’ll take two spoonfuls off the first piece. A quarter of a spoonful goes to the middle and the rest to the end.”
 
-The little fellow came apart down the middle.
+“How do you propose to move a spoonful?”
 
-“Does that hurt it?”
+I’d been so successful in getting the food into cups that I’d quite forgotten where it came from.
 
-“You’ve been doing it to its mother all week.”
+## A piece of the beach
 
-I had Bell put it back.
+A cobbler spends most of the season growing two long pleated lips. When the eggs open she lays one along the nursery and the other on the far side of several respectable colonies of orchard grass. Each child has a fine row of feet down either side of its belly. It plants one row on each lip.
 
-Here is what we eventually learned about the peculiar geography of that stretch of bank. The numbers on our map measured how fast something repeated. An address of 120 meant that, in the time it took the thing at address 1 to come round once, this one came round 120 times.
+If you look at the beach the way we did on our first survey, a child in the act of feeding appears to have been neatly divided down the middle. There’s a good deal of scenery between the halves. In a few cases we’d given them separate names.
 
-There were several ways of getting a purchase on the bank. The cobblers used one in which you could reach across a factor of eleven. You could do it again, which gave you eleven elevens. There was scarcely a trace of a cobbler at the intermediate address. We’d looked quite hard for it.
+What we called an address on the beach was a rate. At address 3 something came round three times in the time it took the corresponding thing at address 1 to come round once. We called that time a beat.
 
-A good pair of lips could bring two stretches of bank into such close agreement that a piece of work done on one counted toward the work required on the other. The animal lived on the saving. It could spend some of it on putting its young to sea.
+The two places where a child put down opposite feet were always in the ratio of eleven elevens. A foot at 1 had its mate at 121. A foot at 1½ had its mate at 181½.
 
-We discovered this by trying to be generous. Bell gave a mother in a copy of the bank twice the usual length of far lip, extending it at both ends. She patiently worked the excess into two handsome rolls and had exactly her usual amount to distribute.
+Bell had a way of shrinking the far landscape and laying it over the near one so that we could watch a whole child eat. This was a great convenience unless one was also interested in the grass.
 
-Then we took a little nick out of the near lip.
+The best explanation I can give of how a cobbler makes a living is to describe an experiment we did on a strip of shed lip.
 
-The corresponding stretch of perfectly good far lip ceased to earn her anything.
+We asked the near lip to hold a little tuck at a particular spot. We asked the far one to lie flat at a spot of our choosing. Ordinarily both orders went through. When we happened to choose exactly the right pair of addresses, we could have two tucks or two flats. We couldn’t have one of each.
 
-The young moved off it at once. One came back twice to make sure.
+“Suppose we want two tucks,” I said. “How many do we have to pay for?”
 
-A map of the nursery could therefore be made on quite a small slip of paper. Mrs. Cobb’s near lip ran from 1 to 1½. Her far lip ran from 121 to 181½. We could put the second set of numbers away for the time being.
+Bell ran it through the accounts.
 
-Across the little interval from 1 to 1½ she had to find room for three children. She had until the turn of the tide to do it. Once the feet set hard, there was no moving anybody.
+“One.”
 
-She began by making two creases.
+There, in the books of the survey, was the first trace we’d found of anything a cobbler could eat. A single piece of work could do duty in two places. The mother grew a length of tissue at each of the places where this was possible. The young lived on the difference in cost.
 
-## The short end
+We could find out where the lips met by issuing contradictory orders. We could measure how much of a meeting there was by issuing identical ones and looking at the bill.
 
-The odd thing about the creases was how far off they were.
+I wish I could say that once we knew this it was obvious where to put the creases.
 
-The first was an eighth of the way up from 1 in address numbers, at 1⅛. The second was at 1 and two sevenths. This left a remarkably long piece at the high end.
+## The other way to label a clock
 
-I supposed she was making allowance for the size of her new acquisition.
+Mrs. Cobb’s near lip went from 1 to 1½. I’d put my first crease at 1 and a sixth and my second at 1 and a third. You can get those figures by marking off half an inch on a ruler and dividing it into three.
 
-Bell showed me eleven more nurseries. The creases went in at precisely the same places. One mother did hers before the eggs opened.
+We needed the first crease a little earlier. We could have found out how much earlier by moving it back and forth on a spare lip until the accounts came right.
 
-We took a copy of an unoccupied lip and folded it exactly in half, at 1¼. Then we let a single youngster feed on each half and measured how much material it put into its float.
+In fact we did. Bell stopped at 1⅛.
 
-The one on the short-numbered end got three helpings for every two the other got.
+“Try a half,” I said.
 
-We exchanged the young. The advantage stayed with the low addresses.
+“Half the address range?”
 
-“You know,” I said, “if I were going to make a living here I’d want a map with equally good pieces of real estate the same size.”
+“Half the dinner.”
 
-Bell produced one. The creases divided it neatly into thirds.
+That came at 1⅕.
 
-“How did you do that?”
+Here are the figures as I had them in the notebook, with my trial cuts left out. By then I’d gone over to writing all the addresses as fractions.
 
-“I asked for the map they use to estimate the cost of copying a district.”
+> Start eating at 1.  
+> A third eaten at 9/8.  
+> Half eaten at 6/5.  
+> Finish at 3/2.
 
-It was the first occasion on which the administrative arrangements of the survey had been of direct scientific interest to me.
+I wanted the address where two thirds would be gone. I particularly wanted to get it without buying another strip of lip.
 
-The new map showed how long you had to wait for a thing to come round once. At address 1 you waited a whole beat. At 1½ you waited two thirds of a beat. The difference, a third of a beat, was the whole extent of Mrs. Cobb’s property on this map.
+I spent a while trying to work out what the tops of the fractions were doing. Bell amused himself by putting the waiting times beside the addresses. He’d been keeping track of those all along because we got charged for the time the copies ran.
 
-The arithmetic is particularly pleasant if you own a clock that ticks nine times to the beat.
+At 9/8 you get nine turns in eight beats. How long do you have to wait for *one* turn?
 
-At the beginning of her lip you wait **nine ticks**.
+Eight ninths of a beat.
 
-At the first crease, where the address is nine eighths, you wait **eight ticks**.
+At 6/5 you wait five sixths. At 3/2 you wait two thirds.
 
-At the second, where it’s nine sevenths, you wait **seven ticks**.
+I wrote the list again, this time in the order in which the information had cost us money.
 
-At the far end you wait **six**.
+> At the start, the wait is one beat.  
+> To eat a third, go to the mark with a wait of 8/9.  
+> To eat half, go to the mark with a wait of 5/6.  
+> To eat the lot, go to the mark with a wait of 2/3.
 
-Each piece was worth one tick.
+The waits were getting shorter. From the first mark to the last the wait lost a third of a beat. By the time we’d eaten a third of the dinner it had lost a ninth. At half a dinner it had lost a sixth.
 
-We could now make a prediction about a species farther up the bank that usually put in a single crease. Halfway between a wait of one beat and a wait of two thirds is a wait of five sixths. The crease ought to be at six fifths, or 1.2.
+I drew a clock that ticked nine times to the beat.
 
-Bell brought up a row of them. A procession of little white elbows stood out along the line at 1.2, like the feet of birds on a wire.
+At the start we waited nine ticks. At the end, six.
 
-I was so pleased with this that I very nearly missed what Mrs. Cobb was doing with her thirds.
+There were the three equal pieces I’d been looking for. One tick bought seven spoonfuls of food.
 
-She gave each child two of them.
+The first crease went where the wait was eight ticks. The second ought to go where the wait was seven.
 
-## The census
+I had a brief, very strong inclination to put it at seven ninths. Fortunately that would have put it outside the animal.
 
-One of the three young had its feet down on the first and second pieces. Another occupied the second and third. The good roller from next door had the first and third, with its middle looped up over the intervening child.
+“If I tell you it takes seven ticks to go round,” I said, “how many times does it go round in nine?”
 
-Every bit of the lip was occupied twice.
+Bell put the crease at **nine sevenths**.
 
-This was quite usual. A healthy piece of lip could support two young abreast. Each got as much out of it as it would have got alone. A third could make its feet stick, but there was no more to be had.
+We still had the figures from my original failure. If our new ruler was any good it ought to tell us why the first piece had contained exactly nine spoonfuls.
 
-Two thirds of a lip at the full rate was just enough to finish a float.
+My first cut had been at seven sixths. The wait there was six sevenths of a beat. We’d used up one seventh of a beat out of a total of one third.
 
-I thought I understood the arrangement. A lip was a double row of feeding places. Each youngster took a seat in one row or the other, changing rows at the creases if necessary.
+One seventh divided by one third is three sevenths. Three sevenths of twenty-one is nine.
 
-I asked Bell which row the roller was in.
+I was ready to try the children again.
 
-We spent the next several days on this question.
+At the turn of the tide all three floats lifted clear. Kit went round twice in the air before she settled down to traveling. I asked Bell to open the record of the undisturbed beach.
 
-The trouble began when we peeled the young off in an experimental copy and offered each of them, in turn, the same small stretch of bare lip. We wanted to see which feeding places it would take if it had first choice.
+Mrs. Cobb’s creases were at nine eighths and nine sevenths.
 
-Each took half the capacity. We could measure this with considerable precision by allowing it to set its feet and then feeling about for what was left free.
+I’d have been glad of a few minutes to enjoy this. Unfortunately Bell had opened the record a little early, and I saw Mrs. Cobb arrive at the nursery carrying Kit.
 
-We put the first two down together. They used the lot. Neither had to give up anything it could do alone.
+She’d picked her up next door.
 
-We started over with the first and the roller. Perfect fit.
+## The exchange
 
-Then the second and the roller. Perfect fit again.
+Mrs. Cobb’s own third child was a poor little thing. It had taken most of the morning getting out of its case, and when at last it came loose it left a considerable part of its fringe behind. It had to go back for it.
 
-“Which one moved over?” I asked.
+The neighbor, an elderly female with a notch out of her lip, had accepted this child in exchange for a beauty that could already roll itself up tight enough to go quite a distance on a single push.
 
-“None of them.”
+We’d come to this part of the bank expressly to study the old female. She’d put thirty-one young to sea in eleven seasons. It seemed an odd time in her career to take up buying inferior children.
 
-“Try setting their feet before they meet.”
+I wanted to see how Mrs. Cobb would have done if she’d kept her own.
 
-We did. We were able to harden the feet separately against exact copies of the same patch and bring the impressions back for comparison. You could take any two impressions, in either order, and get a perfect fit. We could even make the comparisons after the young themselves had gone to sea.
+We knew exactly where to put the creases. We could afford to be very fair to the little fellow.
 
-I drew a little diagram in my notebook. I put the first youngster in the upstairs flat, the second downstairs. Since the roller fitted perfectly with the first, it must live downstairs. Since it fitted perfectly with the second, it must live upstairs.
+We lost him and Ann.
 
-I gave the house more flats.
+On the middle piece, where Ann and the little fellow ought each to have got seven spoonfuls, they’d got seven *between* them.
 
-This occupied me until lunch.
+We gave him Ben for company. Both ate beautifully. Ann and Ben we knew about.
 
-It may save somebody an afternoon if I describe why it doesn’t help. Give the house a hundred rooms. Each youngster has a permanent claim on fifty. If the first and second have no room in common, between them they own the house. The roller has to find fifty rooms belonging to neither.
+I began a fresh page.
 
-There was a substantial discrepancy here. Even if we’d made errors and a few rooms were being claimed twice, we had to account for fifty excess claims. Spread as favorably as possible over the three pairs, at least one pair ought to be fighting over a sixth of the house.
+> Ann and Ben can share.  
+> Ben and the little fellow can share.  
+> Ann and the little fellow can’t.
 
-We could have detected a dispute over a thousandth.
+“Two kinds of feet,” I said. “A right foot and a left foot. Ann and the little chap have the same kind. Ben has the other.”
 
-Bell went back to the original survey records to find out who’d first reported that the lip contained two rows of feeding places.
+I’d put my pencil down before I remembered Kit.
 
-I had.
+Try to put Kit on that page. She ate perfectly well with Ann. That ought to give her Ben’s kind of foot.
+
+And she ate perfectly well with Ben.
+
+I picked the pencil up again.
+
+## Six empty chairs
+
+It was possible there were a great many kinds of feet. A child might take its half of the available feeding places in any number of ways.
+
+Bell suggested we try it with six chairs.
+
+Give Ann the first three. Give Ben the last three. We know they can feed together without interfering in the least, so we’re quite safe doing this.
+
+Now bring Kit in. To get along with Ann she has to take the last three chairs. To get along with Ben she has to take the first three.
+
+“She could move,” I said.
+
+This was worth settling. We took impressions of the three sets of feet while the children were fast asleep in their cases. We tried each pair of impressions against a fresh copy of the same little patch of lip, with the settings locked.
+
+All three pairs fitted. Nothing had moved.
+
+“Perhaps,” I said, “we’re missing a small amount of interference.”
+
+Bell got out six counters for chairs and a handful of pins. We put a red pin in each chair Ann claimed, a blue one in each of Ben’s and a white one in each of Kit’s. This time we allowed any arrangement whatever, provided each child got three pins.
+
+Nine pins. Six chairs. At least three pins had to go into chairs that already had somebody’s pin in them.
+
+Every time that happened we had a dispute between two children. Put a third pin in a chair and you start two fresh disputes. There was no economy in piling them up.
+
+We had at least three disputes to distribute among three pairs of children. At least one pair had to be fighting over a whole chair out of six.
+
+You can make it come out exactly that well. Give one chair to Ann and Ben, one to Ben and Kit, one to Kit and Ann. Give each child a private chair with the three you have left.
+
+Try it with six thousand chairs. Nine thousand pins. Three thousand extra pins. Somebody’s going to have to explain away a thousand chairs.
+
+We could detect interference over a thousandth of the lip. We were looking for at least a sixth.
+
+I took the pins out of the chairs.
+
+There was a little drawing of a tuck on the previous page. I’d drawn it in the margin when I thought the difficult thing about a cobbler was where it lived.
 
 ## What a foot does
 
-The most useful animal we found that season was a youngster which had managed to get both sets of feet fast to the same lip. With every effort to free itself it made a small, beautifully distinct movement in the surface beneath it.
+When you ask a piece of lip to hold a tuck, you get to say which way.
 
-I had Bell follow one foot.
+Bell showed me a slow picture of Ann eating. She put a foot down, drew a little tuck toward her, let it go and drew it toward her again. The tuck ran straight through one Ben was making at the same time. At the crossing either animal could deepen its own tuck without troubling the other.
 
-It made a little tuck.
+I cleared the breakfast things off the table, with the exception of a saucer which was stuck to the cloth with marmalade. It made an excellent marker.
 
-I’d seen thousands of these under the adults. What I hadn’t appreciated was that a tuck could travel straight through another tuck. At the crossing you could deepen either one, or let it out again, without troubling the other.
+You can do this with a coin on a handkerchief. Pick two directions at right angles. In my case one went toward the window and the other toward the door. Keep track of where the coin starts.
 
-Imagine a piece of soft cloth on a table. Put a finger on it. You can move the cloth a little toward the window, or a little toward the door. Suppose these are the two directions at right angles to one another.
+Give Ann the edge of the cloth nearest the window. She can draw the saucer an inch toward the window, two inches, half an inch, or give back as much as she’s taken. There’s only one question to ask her about the position of the saucer. How far along that line would she like it?
 
-The first child could pull toward the window and ease off again. The second could do the same toward the door.
+Ben has the edge by the door. He gets a question of his own. I can give the two children their instructions in either order. If I change my mind about Ben’s answer, Ann can keep hers.
 
-The roller pulled diagonally, equally toward both.
+Kit has a corner. She pulls diagonally. Every inch toward the door brings the saucer an inch toward the window too.
 
-I tried to draw its share of the cloth.
+“How many instructions do I have to give her?” I asked.
 
-This time I had the sense to stop.
+“One.”
 
-Give me the window child and the door child and I can make any little movement of the cloth I please. Give me the roller and the window child and I can still do it. To go straight toward the door, I get the roller to pull diagonally and the other child to give back just the window part.
+“But she’s moving it both ways.”
 
-The two together could do everything. Each alone could do one independently adjustable thing. There was no movement, however small, that either could make alone that the other could also make alone, apart from sitting still.
+“Ask her to go two inches toward the door and only one toward the window.”
 
-The same was true whichever two I picked.
+I tried it. My free hand came up quite of its own accord and took hold of Ann’s edge of the tablecloth.
 
-And if you gave me all three, I couldn’t do a single new thing with the cloth.
+There was the distinction I’d missed with the chairs. You could see Kit’s work in both measurements. You could only change one of them to suit yourself. The price of getting the other one right was a second child.
 
-It’s worth pointing out what a convenience this was to a young cobbler. It could arrive on a patch where somebody else had already settled, put down its own particular sort of foot, and have an excellent chance of getting a full meal without either party having to negotiate a change of address.
+Here’s a little job for Kit and Ann. Ben’s asleep. Move the saucer an inch straight toward the door and leave it there. You’re allowed to push the cloth back as well as pull it toward you.
 
-There was, however, one sort of occupant with whom it could do absolutely nothing of the kind.
+I took Kit’s corner and drew the saucer an inch each way. There was the inch toward the door I wanted, along with an inch toward the window I had no use for.
 
-We went back to the child Mrs. Cobb had given away.
+Ann gave back the window inch.
 
-## A good home
+There was Ben’s stroke, made entirely by the other two children.
 
-On the morning of the exchange, before any of the young had fixed their feet, Mrs. Cobb had gone round the brood with a little forked appendage under her lip. She’d taken impressions from two children at a time, closed the fork and given it a twist.
+I tried to think of something that would require all three. After a little while I realized I’d just proved I could dispense with Ben on every occasion on which I might want him.
 
-On the third trial the fork folded flat.
+And by taking back the door inch instead, I could dispense with Ann.
 
-The two children in it were the little fellow with the damaged fringe and the largest of her brood. Both pulled toward the window.
+A foot gave its owner command of one independently adjustable amount. A good pair gave you two. There was room for any number of different ways of having one.
 
-Suppose the largest took its two thirds of the nursery. Of the three pieces, only one would remain on which the little fellow could get a full helping. He needed two.
+I wrote a new question at the head of the page.
 
-No ingenuity in the positioning of the creases could help. Between them those two children needed four thirds of a lip in the same direction.
+*How much can you do with both that you couldn’t do with the first one?*
 
-Next door, the old female had two diagonals and a door.
+For Ann followed by Kit the answer was one whole new adjustment. For Ann followed by the little fellow it was none. For Ann and Kit followed by Ben it was none again, although Ben would have added a whole adjustment to either of them separately.
 
-I went back through the record of her thirty-one successes. On six mornings she’d been out early with a youngster tucked under her lip. On two of those mornings she’d visited more than one neighbor. Once she’d gone all the way round the end of the bank and come back with what I now strongly suspected was the very child she’d set out with.
+In the margin I wrote *dimension* beside the number of questions whose answers I could choose independently. It was the first time I’d had occasion to measure the dimension of a breakfast table by finding out who could dispense with whom.
 
-The two mothers met on a narrow strip of unoccupied bank. Each took an impression of the other’s offering. Each tried it against the impressions she’d kept of her two remaining children.
+I had a use for this arithmetic almost at once.
 
-Four little twists. The forks held.
+## An order for a child
 
-Then Mrs. Cobb took charge of the roller and the old female went home with a window.
+We’d seen very little of the inside of the old female’s nursery. I asked Bell to stop the morning before she brought her children out.
 
-That left one small matter. Mrs. Cobb had given away the weaker of her two windows. The neighbor, offered the same choice of two diagonals, had parted with a particularly fine specimen.
+I wanted to put in writing what we expected to find there.
 
-I was curious to see whether the old female had some means of judging a youngster’s prospects that we lacked.
+Mrs. Cobb had two windows and a door. The little fellow was a window. The old female had supplied a diagonal in return. We knew all six young had gone to sea. The little fellow had passed our station just after dark, making good speed with an action rather like that of a man in a hurry to get out of a sleeping bag.
 
-Bell ran the morning back a little farther.
+There was a possibility we ought to dispose of first. Perhaps we simply hadn’t learned how to cut a nursery for two windows. We’d tried only a few arrangements.
 
-The old female had set out with the other diagonal. She’d got about a third of the way to Mrs. Cobb’s when the roller caught up with her. She put it back. It came after her again.
+Imagine giving the two windows a private nursery with Ben removed altogether. Even then, over the whole length of the lip, they could do only one foot’s worth of work between them. Twenty-one spoonfuls. They needed twenty-eight.
 
-On the fourth occasion she held the two of them side by side for a moment, with her fork hanging loose between them.
+A mother with two windows could cut the nursery into a million pieces and she’d still need a customer. The same went for two doors or two diagonals.
+
+Suppose we’d been given the job of finding a customer for that spare window. What would the customer’s other two children have to be like?
+
+Neither could be a window. They had to be different from each other. Among the three sorts of feet we’d seen on the bank, that left a door and a diagonal.
+
+So before the trade the old female ought to have had **a door and two diagonals**.
+
+Bell let the morning run.
+
+One door. Two diagonals.
+
+Under her chin the old female had a small fork. She took impressions from two children at a time, closed the fork and gave it a twist. Twice it held firm. The third time it folded flat.
+
+She picked up a diagonal and set out for Mrs. Cobb’s.
+
+It was the wrong one.
+
+Kit, the good roller, was still in the nursery.
+
+She caught up with her mother about a third of the way along the bank. The old female put her back. She came after her again.
+
+On the fourth occasion the old female held the two of them side by side for a moment, with the fork hanging loose between them.
+
+There was very little to choose between the two children by any measurement we’d learned to make that morning.
 
 Then she put down the one that would stay where it was put.
 
 ---
 
-[Series](README.md) · [Field notes and sources](DISCOVERIES.md) · [Next · The arithmetic of halves](02-the-arithmetic-of-halves.md)
+[Series](README.md) · [Field notes and sources](DISCOVERIES.md) · [Next · The third mouth](02-the-third-mouth.md)

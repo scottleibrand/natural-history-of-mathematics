@@ -1,8 +1,7 @@
 # Reading progress
 
-1. The exchange was read. The reader liked the alienness but learned no new math. Leave it intact.
-   - Chapter 1B is an alternative telling for comparison. Await the reader’s preference before changing the primary version.
-2. The arithmetic of halves was inserted to let the reader discover a local-to-global bound. Await feedback.
-3. The milk tooth is provisional. Keep the original GitHub path for Reader and feed links. The stored Reader body predates renumbering. The title and current GitHub text control.
+1. The reader chose the interleaved 1B opening. The official chapter keeps its experiment and restores the cloth explanation with a saucer. Earlier comparison versions are in Git at 29d8c0e.
+2. The third mouth follows the unresolved geography of Chapter 1. Await feedback.
+3. The arithmetic of halves and 4. The milk tooth are provisional. Their historic filenames preserve incoming links. Original Reader copies have earlier numbering. The reader is handling archiving.
 
-Keep one to three speculative installments waiting each time. Tag them Recommended and natural history of mathematics. Revise or replace based on feedback.
+Keep one to three chapters ahead each time. Save fresh articles with Recommended and the series tag. Preserve highlights on earlier copies. Await feedback before drafting beyond Chapter 4.

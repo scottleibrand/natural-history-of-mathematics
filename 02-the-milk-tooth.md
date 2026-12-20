@@ -1,6 +1,6 @@
 # The milk tooth
 
-*The Natural History of Mathematics · Chapter 3*
+*The Natural History of Mathematics · Chapter 4*
 
 For nine days after the young cobblers went to sea we watched a small animal dig an exceedingly deep hole in the bank.
 

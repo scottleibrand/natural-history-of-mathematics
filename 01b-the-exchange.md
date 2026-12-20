@@ -2,6 +2,8 @@
 
 *The Natural History of Mathematics · Chapter 1B*
 
+*Comparison draft. [Read the official opening with the tablecloth experiment](01-the-exchange.md).*
+
 Mrs. Cobb put three children to sea on the evening tide. Given the same three children, the same provisions and a quarter of an hour’s head start, I put two to sea.
 
 The third made a brave attempt to get off the beach by rolling. It got quite a long way up the back of its mother, who was lying down at the time, and fell off the other side.
@@ -330,4 +332,4 @@ Then she put down the one that would stay where it was put.
 
 ---
 
-[Series](README.md) · [Field notes and sources](DISCOVERIES.md) · [Next · The arithmetic of halves](02-the-arithmetic-of-halves.md)
+[Series](README.md) · [Field notes and sources](DISCOVERIES.md) · [Next · The third mouth](02-the-third-mouth.md)

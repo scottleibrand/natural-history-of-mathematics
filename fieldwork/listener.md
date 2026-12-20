@@ -1,6 +1,6 @@
 # After the milk tooth
 
-[Chapter 3](../02-the-milk-tooth.md) · [Series](../README.md)
+[Chapter 4](../02-the-milk-tooth.md) · [Series](../README.md)
 
 ## A problem the authors actually had
 
