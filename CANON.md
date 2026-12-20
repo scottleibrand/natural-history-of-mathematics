@@ -5,3 +5,7 @@ March 2027 is the fictional handoff date. Bell is a survey agent. The narrator i
 The bank has a seasonal transport event. Cobbler young must finish a float before the turn. The adult's paired lips use a crossing at 11². The two lips are distinct in the display. Count shared length in reciprocal addresses. A fixed youngster can bridge separate pieces. Creases divide the provision. The two directions of the local plane can be adjusted independently. Young have one fixed line each. Parallel feet compete for one rate. Three different lines are observed. Any two distinct lines suffice. Each child needs two thirds of a single full rate. See [the calculations](DISCOVERIES.md).
 
 Mrs. Cobb starts with two windows and a door. Her notched neighbor starts with two diagonals and a door. The poor window survives. The roller gets its way. Forks test pairs. No human speech or human-style number notation is attributed to the animals. The meanings of kinship, intention and individuality remain provisional. Extend rules locally when observations warrant it.
+
+## Provisional observations from chapter 2
+
+Bell uses he/him. Orchard grass sheds knobs. Listeners invert along factors 7 and 11. Each head has a short and a long tooth, reversed at the other end. Both heads share a bladder. The four readings are taken on a steady patch. The mother reverses her head, Gimlet uses two heads. See [the model](fieldwork/listener.md). Revise with the story after feedback.

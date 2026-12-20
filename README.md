@@ -8,6 +8,12 @@ Mrs. Cobb gets a remarkably good price for a child with a damaged fringe. What d
 
 [Download the chapter as an EPUB](The-Exchange.epub) · [Field notes and sources](DISCOVERIES.md) (spoilers) · [Reproduce the arithmetic](fieldwork/check.py)
 
+## [2 · The milk tooth](02-the-milk-tooth.md)
+
+A young listener spends nine days digging for dinner and finds its own tail.
+
+[Download EPUB](The-Milk-Tooth.epub) · [Field notes and sources](fieldwork/listener.md) (spoilers) · [Reproduce the arithmetic](fieldwork/listener.py)
+
 ## Expedition records
 
 [Established rules](CANON.md) · [Open questions](RESEARCH.md) · [Writing brief](AUTHOR.md) · [Reading progress](PROGRESS.md)
