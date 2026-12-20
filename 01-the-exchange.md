@@ -257,3 +257,7 @@ The old female had set out with the other diagonal. She’d got about a third of
 On the fourth occasion she held the two of them side by side for a moment, with her fork hanging loose between them.
 
 Then she put down the one that would stay where it was put.
+
+---
+
+[Series](README.md) · [Field notes and sources](DISCOVERIES.md)
