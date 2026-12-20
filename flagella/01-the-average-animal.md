@@ -363,4 +363,4 @@ I put a question mark beside the number of things it could do with a shrimp.
 
 ---
 
-[Field notes · How the authors of the BSD manuscript faced the same averaging trap](notes.md) · [Series](../README.md)
+[Field notes · How the authors of the BSD manuscript faced the same averaging trap](notes.md) · [Series](../README.md) · [Next · The missing tooth](02-the-missing-tooth.md)

@@ -11,3 +11,5 @@ The selected voice and structure are those of 1B. Start learning on the first sc
 ## Flagella reboot
 
 Use familiar silhouettes, motion, feeding and ecology. Let the mathematics supply the strangeness. Assume the reader readily understands linear independence, redundancy and span with concrete examples. Keep axes, units and what one observation represents explicit. Name a concept as soon as it does useful work. Reuse the name in predictions. Bring a genuinely consequential issue from a proof into the story early. Follow each story with a compact reference and source map. The archived cobbler canon does not govern the pond.
+
+Include the complete field notes in the chapter itself, including in Reader and the EPUB. Give each reader a chance to try a discriminating experiment, then explain the connection to the source and the limits of the analogy.
